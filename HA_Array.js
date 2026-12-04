@@ -27,6 +27,10 @@ console.log("expect element placed in the array with the following position:", n
 
 //7 Use join() to convert array into string
 //8 Use reverse() to reverse the array
+// using Array:
+console.log(num.reverse().join())
+
+//Using String:
 let a = "ECNALUBMA"
 let str = a.toLowerCase()
 console.log(str)
@@ -42,7 +46,7 @@ console.log(tstring)
 
 //9 Use sort() to sort the array
 let b = [2, 1, 7, 3, 5]
-console.log(b.sort())
+console.log(b.sort((a,b)=>(a-b)))
 
 let c = ["test", "doc", "final", "array"]
 console.log(c.sort())
