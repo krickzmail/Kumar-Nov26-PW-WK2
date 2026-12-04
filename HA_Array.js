@@ -1,35 +1,35 @@
-let num = ["Test@gmail.com", 35, "test", 67, 91, "KR", 54, 9087654321]
+let testData = ["Test@gmail.com", 35, "test", 67, 91, "KR", 54, 9087654321]
 //1 Use push() to add elements into an array
-num.push("Javascript")
-console.log("After push:", num)
+testData.push("Javascript")
+console.log("After push:", testData)
 
 //2 Use pop() to remove the last element
-num.pop()
-console.log("After pop:", num)
+testData.pop()
+console.log("After pop:", testData)
 
 //3 Use shift() to remove the first element
-num.shift()
-console.log("After shift:", num)
+testData.shift()
+console.log("After shift:", testData)
 
 //4 Use unshift() to add an element at the beginning
-num.unshift("add")
-console.log("After unshift:", num)
+testData.unshift("add")
+console.log("After unshift:", testData)
 
 //5 Use includes() to check whether an element exists
-if (num.includes(67)) {
+if (testData.includes(67)) {
     console.log("Element is present in the Array list")
 }else {
     console.log("Element is not present in the Array list")
 }
 
 //6 Use indexOf() to find the position of an element
-console.log("expect element placed in the array with the following position:", num.indexOf(91))
+console.log("expect element placed in the array with the following position:", testData.indexOf(91))
 
 //7 Use join() to convert array into string
-console.log("After join:", num.join(","))
+console.log("After join:", testData.join(","))
 
 //8 Use reverse() to reverse the array
-console.log("After reverse:", num.reverse())
+console.log("After reverse:", testData.reverse())
 
 // String Reverse Example
 let a = "ECNALUBMA"
