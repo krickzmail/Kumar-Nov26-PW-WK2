@@ -23,7 +23,7 @@ if (testData.includes(67)) {
 }
 
 //6 Use indexOf() to find the position of an element
-console.log("expect element placed in the array with the following position:", testData.indexOf(91))
+console.log("Index of 91:", testData.indexOf(91))
 
 //7 Use join() to convert array into string
 console.log("After join:", testData.join(","))
