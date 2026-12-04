@@ -32,25 +32,25 @@ console.log("After join:", testData.join(","))
 console.log("After reverse:", testData.reverse())
 
 // String Reverse Example
-let a = "ECNALUBMA"
-let str = a.toLowerCase()
-console.log(str)
+let vehicleName = "ECNALUBMA"
+let lowerCaseVehicleName  = vehicleName.toLowerCase()
+console.log(lowerCaseVehicleName)
 
-let str1 = str.split("")
-console.log(str1)
+let vehicleCharacters = lowerCaseVehicleName.split("")
+console.log(vehicleCharacters)
 
-let revstr1 = str1.reverse()
-console.log(revstr1)
+let reversedCharacters = vehicleCharacters.reverse()
+console.log(reversedCharacters)
 
-let tstring = revstr1.join("")
-console.log(tstring)
+let reversedVehicleName = reversedCharacters.join("")
+console.log(reversedVehicleName)
 
 //9 Use sort() to sort the array
-let b = [2, 1, 7, 3, 5]
-console.log(b.sort((a,b)=>(a-b)))
+let numbers = [2, 1, 7, 3, 5]
+console.log(numbers.sort((a,b)=>(a-b)))
 
-let c = ["test", "doc", "final", "array"]
-console.log(c.sort())
+let words = ["test", "doc", "final", "array"]
+console.log(words.sort())
 
-let d = ["zen", 5, 9087654321, "KR1"]
-console.log(d.sort())
+let mixedValues = ["zen", 5, 9087654321, "KR1"]
+console.log(mixedValues.sort())
