@@ -16,9 +16,9 @@ num.unshift("add")
 console.log("After unshift:", num)
 
 //5 Use includes() to check whether an element exists
-if(num.includes(67)){
+if (num.includes(67)) {
     console.log("Element is present in the Array list")
-}else{
+}else {
     console.log("Element is not present in the Array list")
 }
 
