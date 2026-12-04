@@ -26,11 +26,12 @@ if(num.includes(67)){
 console.log("expect element placed in the array with the following position:", num.indexOf(91))
 
 //7 Use join() to convert array into string
-//8 Use reverse() to reverse the array
-// using Array:
-console.log(num.reverse().join())
+console.log("After join:", num.join(","))
 
-//Using String:
+//8 Use reverse() to reverse the array
+console.log("After reverse:", num.reverse())
+
+// String Reverse Example
 let a = "ECNALUBMA"
 let str = a.toLowerCase()
 console.log(str)
