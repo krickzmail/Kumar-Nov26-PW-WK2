@@ -5,3 +5,6 @@ Practice program for array methods like push, pop, shift, unshift, join, reverse
 
 ## **HA_TotalSum.js**
 Add all numbers in an array and print the total sum.
+
+## **HA_Callback.js**
+Implemented a callback function to display the browser version after a 2-second delay. Used setTimeout() to simulate waiting for data from a server.
