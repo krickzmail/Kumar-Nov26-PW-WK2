@@ -1,4 +1,4 @@
-let testData = ["Test@gmail.com", 35, "test", 67, 91, "KR", 54, 9087654321]
+const testData = ["Test@gmail.com", 35, "test", 67, 91, "KR", 54, 9087654321]
 //1 Use push() to add elements into an array
 testData.push("Javascript")
 console.log("After push:", testData)
@@ -18,7 +18,7 @@ console.log("After unshift:", testData)
 //5 Use includes() to check whether an element exists
 if (testData.includes(67)) {
     console.log("Element is present in the Array list")
-}else {
+} else {
     console.log("Element is not present in the Array list")
 }
 
@@ -29,28 +29,33 @@ console.log("Index of 91:", testData.indexOf(91))
 console.log("After join:", testData.join(","))
 
 //8 Use reverse() to reverse the array
+// reverse() changes the original array
 console.log("After reverse:", testData.reverse())
 
 // String Reverse Example
-let vehicleName = "ECNALUBMA"
-let lowerCaseVehicleName  = vehicleName.toLowerCase()
+const vehicleName = "ECNALUBMA"
+const lowerCaseVehicleName = vehicleName.toLowerCase()
 console.log(lowerCaseVehicleName)
 
-let vehicleCharacters = lowerCaseVehicleName.split("")
+const vehicleCharacters = lowerCaseVehicleName.split("")
 console.log(vehicleCharacters)
 
-let reversedCharacters = vehicleCharacters.reverse()
+// reverse() changes vehicleCharacters itself
+const reversedCharacters = vehicleCharacters.reverse()
 console.log(reversedCharacters)
 
-let reversedVehicleName = reversedCharacters.join("")
+const reversedVehicleName = reversedCharacters.join("")
 console.log(reversedVehicleName)
 
 //9 Use sort() to sort the array
-let numbers = [2, 1, 7, 3, 5]
-console.log(numbers.sort((a,b)=>(a-b)))
+// Numeric sort requires a compare function
+const numbers = [2, 1, 7, 3, 5]
+console.log(numbers.sort((a, b)=>(a - b)))
 
-let words = ["test", "doc", "final", "array"]
+// Default sort compares strings alphabetically
+const words = ["test", "doc", "final", "array"]
 console.log(words.sort())
 
-let mixedValues = ["zen", 5, 9087654321, "KR1"]
+// Mixed values are converted to strings before sorting
+const mixedValues = ["zen", 5, 9087654321, "KR1"]
 console.log(mixedValues.sort())
