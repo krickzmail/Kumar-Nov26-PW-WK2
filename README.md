@@ -8,3 +8,8 @@ Add all numbers in an array and print the total sum.
 
 ## **HA_Callback.js**
 Implemented a callback function to display the browser version after a 2-second delay. Used setTimeout() to simulate waiting for data from a server.
+
+## **browserLaunch.spec.ts**
+This file contains Playwright automation scripts to launch different browsers and retrieve page information.
+- launchEdgeBrowser: Launches Microsoft Edge, navigates to RedBus, and prints the page title and URL.
+- launchWebkitBrowser: Launches WebKit, navigates to Flipkart, and prints the page title and URL.
