@@ -7,9 +7,10 @@ const edgeBrowserVersion = "158.0.4370.61"
 
 //called/callback function:
 function displayBrowserVersion(browserName) {
-    if (browserName.toLowerCase() === 'chrome') {
+    const name = browserName.toLowerCase()
+    if (name === 'chrome') {
         console.log("Chrome browser version is: ", chromeBrowserVersion)
-    } else if (browserName.toLowerCase() === 'edge') {
+    } else if (name === 'edge') {
         console.log("Edge browser version is: ", edgeBrowserVersion)
     } else {
         console.log("Invalid browser name")
