@@ -30,7 +30,8 @@ console.log("After join:", testData.join(","))
 
 //8 Use reverse() to reverse the array
 // reverse() changes the original array
-console.log("After reverse:", testData.reverse())
+const reversedTestData = testData.reverse()
+console.log("After reverse:", reversedTestData)
 
 // String Reverse Example
 const vehicleName = "ECNALUBMA"
