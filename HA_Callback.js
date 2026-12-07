@@ -19,11 +19,11 @@ function displayBrowserVersion(browserName) {
 }
 
 //calling/caller function:
-function checkBrowserVersion(callback) {
+function checkBrowserVersion(browserName, callback) {
     console.log("Checking browser version...")
     setTimeout(() => {
-        callback(browser)
+        callback(browserName)
     }, 2000) // 2-second delay
 
 }
-checkBrowserVersion(displayBrowserVersion)
+checkBrowserVersion(browser, displayBrowserVersion)
