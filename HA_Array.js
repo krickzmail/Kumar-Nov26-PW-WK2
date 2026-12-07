@@ -51,7 +51,7 @@ console.log(reversedVehicleName)
 //9 Use sort() to sort the array
 // Numeric sort requires a compare function
 const numbers = [2, 1, 7, 3, 5]
-console.log(numbers.sort((a, b)=>(a - b)))
+console.log(numbers.sort((a, b) => (a - b)))
 
 // Default sort compares strings alphabetically
 const words = ["test", "doc", "final", "array"]
