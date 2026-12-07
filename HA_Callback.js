@@ -1,4 +1,4 @@
-let browser = "Chrome"
+const browser = "Chrome"
 //let browser = "EdGe"
 //let browser = ""
 
