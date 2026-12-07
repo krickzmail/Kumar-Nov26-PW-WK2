@@ -11,11 +11,9 @@ function displayBrowserVersion(browserName) {
         console.log("Chrome browser version is: ", chromeBrowserVersion)
     } else if (browserName.toLowerCase() === 'edge') {
         console.log("Edge browser version is: ", edgeBrowserVersion)
-    }
-    else {
+    } else {
         console.log("Invalid browser name")
     }
-
 }
 
 //calling/caller function:
